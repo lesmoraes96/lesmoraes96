@@ -1,6 +1,6 @@
 # Hi, I'm Luís Eduardo 👋
 
-Senior Software Engineer working on card payments (Java backend), based in Brazil. Previously at WEX and IBM.
+Senior Software Engineer working on card payments (Java backend) at PPRO, based in Brazil. Previously at WEX and IBM.
 
 I build and operate backend systems where correctness and resilience matter, and I'm growing toward technical leadership and architecture roles (Staff Engineer, Tech Lead, Solutions Architect).
 
