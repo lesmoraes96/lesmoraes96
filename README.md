@@ -14,6 +14,7 @@ Java · Spring Boot · REST APIs · microservices · AWS · event-driven systems
 - **[smart-agro-water](https://github.com/lesmoraes96/smart-agro-water)**: serverless predictive irrigation prototype on AWS Lambda with an LSTM forecast.
 
 ## Contact
+- Portfolio: [lesmoraes96.github.io](https://lesmoraes96.github.io/)
 - LinkedIn: [Luis Eduardo dos Santos Moraes](https://www.linkedin.com/in/luis-eduardo-dos-santos-moraes-75954054/)
 - Email: luis.moraes96@hotmail.com
 
