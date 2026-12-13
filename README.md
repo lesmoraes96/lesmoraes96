@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Luís Eduardo 👋
 
-<!--
-**lesmoraes96/lesmoraes96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer working on card payments (Java backend), based in Brazil. Previously at WEX and IBM.
 
-Here are some ideas to get you started:
+I build and operate backend systems where correctness and resilience matter, and I'm growing toward technical leadership and architecture roles (Staff Engineer, Tech Lead, Solutions Architect).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+Java · Spring Boot · REST APIs · microservices · AWS · event-driven systems · observability · CI/CD
+
+## Projects
+- **[insurance-api-hexagonal](https://github.com/lesmoraes96/insurance-api-hexagonal)**: Spring Boot API structured with ports and adapters, with CI and a candid list of design limitations.
+- **[datalogger-local](https://github.com/lesmoraes96/datalogger-local)**: ESP32 data logger for pharmaceutical clean rooms (SD logging, Modbus TCP, cloud API, Grafana), aligned with RAMI 4.0.
+- **[smart-agro-water](https://github.com/lesmoraes96/smart-agro-water)**: serverless predictive irrigation prototype on AWS Lambda with an LSTM forecast.
+
+## Contact
+- LinkedIn: [Luis Eduardo dos Santos Moraes](https://www.linkedin.com/in/luis-eduardo-dos-santos-moraes-75954054/)
+- Email: luis.moraes96@hotmail.com
+
+## Currently
+Following distributed systems, resilience engineering and AI-assisted software engineering.
