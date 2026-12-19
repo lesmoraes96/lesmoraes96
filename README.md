@@ -9,6 +9,7 @@ Java · Spring Boot · REST APIs · microservices · AWS · event-driven systems
 
 ## Projects
 - **[payments-orchestrator](https://github.com/lesmoraes96/payments-orchestrator)**: payment orchestration with idempotency keys, transactional outbox to Kafka, retry and circuit breaker, and reconciliation of lost-response ghost charges. Tested against real PostgreSQL and Kafka.
+- **[reconciliation-copilot](https://github.com/lesmoraes96/reconciliation-copilot)**: read-only MCP server and triage agent for payment discrepancies, with evals and prompt-injection tests.
 - **[insurance-api-hexagonal](https://github.com/lesmoraes96/insurance-api-hexagonal)**: Spring Boot API structured with ports and adapters, with CI and a candid list of design limitations.
 - **[datalogger-local](https://github.com/lesmoraes96/datalogger-local)**: ESP32 data logger for pharmaceutical clean rooms (SD logging, Modbus TCP, cloud API, Grafana), aligned with RAMI 4.0.
 - **[smart-agro-water](https://github.com/lesmoraes96/smart-agro-water)**: serverless predictive irrigation prototype on AWS Lambda with an LSTM forecast.
